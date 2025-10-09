@@ -1,8 +1,12 @@
 typealias OnURLReceivedCallback = (URL) -> Void
 
-class ExpoLinkingRegistry {
-  static let shared = ExpoLinkingRegistry()
-  var initialURL: URL?
+@_spi(DevLauncher)
+public class ExpoLinkingRegistry {
+  @_spi(DevLauncher)
+  public static let shared = ExpoLinkingRegistry()
+
+  @_spi(DevLauncher)
+  public var initialURL: URL?
 
   private init() { }
 }
